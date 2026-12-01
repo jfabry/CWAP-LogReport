@@ -32,7 +32,7 @@ LINE_RE = re.compile(
     r"^(\d{4}-\d{2}-\d{2}) - (\d{2}:\d{2}:\d{2}) - (.*) - (\S+)\s*$"
 )
 
-TAGS_OF_INTEREST = {"ajp", "pex"}
+TAGS_OF_INTEREST = {"ajp", "pex", "inv", "doc"}
 TAG_SUBSTRING_OF_INTEREST = "prof"
 
 
